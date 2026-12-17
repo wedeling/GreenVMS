@@ -24,9 +24,7 @@ The repository includes implementations of:
 
 The accompanying Jupyter notebook reproduces the figures and numerical experiments presented in the article, including comparisons with high-resolution reference solutions.
 
-To explore the results, open the notebook in JupyterLab or Jupyter Notebook and execute the cells sequentially.
-
-The numerical experiments include both **one-way reconstruction**, where the resolved velocity is prescribed from reference data, and **two-way coupled simulations**, where the resolved solution is computed using the VMS closure.
+To explore the results, open the notebook in JupyterLab or Jupyter Notebook and execute the cells.
 
 ## Reference
 
