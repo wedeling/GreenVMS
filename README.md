@@ -1,7 +1,5 @@
 # GreenVMS
 
-**Analytical Element Green's Functions and Iterative Small-Scale Reconstruction in the Variational Multiscale Method**
-
 This repository contains the Python implementation and Jupyter notebook accompanying the research article *Analytical Element Green's Functions and Iterative Small-Scale Reconstruction in the Variational Multiscale Method*, by Wouter N. Edeling and Giovanni Ghisalberti.
 
 The code is intended to reproduce the analytical and numerical results presented in the article.
