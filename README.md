@@ -33,12 +33,6 @@ To explore the results, open the notebook in JupyterLab or Jupyter Notebook and 
 
 The numerical experiments include both **one-way reconstruction**, where the resolved velocity is prescribed from reference data, and **two-way coupled simulations**, where the resolved solution is computed using the VMS closure.
 
-## Main findings
-
-The numerical experiments demonstrate that accounting for elementwise linear advection and preserving closure-relevant spatial information can substantially improve resolved-scale accuracy compared with conventional scalar stabilization.
-
-In particular, the full Green's-function closure can be reproduced by a linear projection of the fine scales that preserves their zeroth and first spatial moments. Furthermore, applying the full Green's-function closure only in selected boundary elements achieves high accuracy at substantially reduced computational cost.
-
 ## Reference
 
 W. N. Edeling and G. Ghisalberti, *Analytical Element Green's Functions and Iterative Small-Scale Reconstruction in the Variational Multiscale Method*.
