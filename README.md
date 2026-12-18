@@ -24,7 +24,12 @@ The repository includes implementations of:
 
 The accompanying Jupyter notebook reproduces the figures and numerical experiments presented in the article, including comparisons with high-resolution reference solutions.
 
-To explore the results, open the notebook in JupyterLab or Jupyter Notebook and execute the cells.
+To explore the results, open the notebook in JupyterLab or Jupyter Notebook and execute the cells. The main content of this repository is:
+
+* `results.ipynb`: the Jupyter notebook
+* `burgers.py`: the 1D VMS Burgers' solver
+* `steady_state_solutions/`: folder containing various DNS Burgers' solutions at the steady state
+* `data/`: folder containing transient DNS data
 
 ## Reference
 
